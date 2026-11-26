@@ -224,3 +224,5 @@ Set Render's `CORS_ORIGINS` to the two Vercel origins, separated by a comma. Kee
 - The backend's default local photo storage is on disk and may not be persistent across ephemeral hosting deployments. Configure Supabase for hosted photo storage.
 - The API allows all origins when `CORS_ORIGINS` is unset; configure explicit origins for deployment.
 - The risk score is a fixed heuristic in `crud.py`, not a validated risk model. Its exact behavior is described under Features.
+## License
+-This project is under the MIT License
