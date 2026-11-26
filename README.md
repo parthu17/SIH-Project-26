@@ -6,9 +6,40 @@ Inspectra is an institution inspection and monitoring project for Smart India Ha
 
 ## Problem Statement
 
-<!-- TODO: Paste the official SIH26095 problem statement text here. -->
+# SIH26095 - Smart Real-Time Monitoring & Inspection Mobile App
 
-<!-- TODO: Add the official problem statement theme/domain here. -->
+- **PS Number:** SIH26095
+- **Organization:** Ministry of Social Justice and Empowerment (MoSJE)
+- **Category:** Software
+- **Theme:** Smart Automation
+- **Deadline:** 30 September 2026
+
+## Description
+
+• Problem Statement Develop a centralized mobile application for real-time monitoring, surprise inspections, CCTV surveillance integration, and random inspection assignment for projects/institutes/NGOs running under DoSJE schemes.
+• Key Features
+• Live CCTV feed integration from projects/institutes
+• Random Video Conferencing (VC) connectivity with Project Incharge/Staff/Beneficiaries
+• Real-time monitoring dashboard for Department officials
+• Mobile-based inspection module for PMU/Inspection Teams
+• Random assignment of inspection duties through AI/automation
+• Geo-tagged inspection reports and live evidence capture
+• AI-based anomaly and attendance analytics
+• Stakeholders
+• DoSJE Divisions
+• PMU Teams
+• NGOs/Institutes
+• Beneficiaries
+• State/District Authorities
+• Expected Outcomes:
+• Improved transparency and accountability
+• Reduction in fake reporting and proxy functioning
+• Real-time monitoring of projects
+• Better inspection governance and compliance
+• Enhanced citizen-centric service delivery
+
+---
+Source: https://sih.gov.in/sih2026PS
 
 ## Features
 
@@ -194,23 +225,5 @@ Set Render's `CORS_ORIGINS` to the two Vercel origins, separated by a comma. Kee
 - The API allows all origins when `CORS_ORIGINS` is unset; configure explicit origins for deployment.
 - The risk score is a fixed heuristic in `crud.py`, not a validated risk model. Its exact behavior is described under Features.
 
-<!-- TODO: Add owner-approved future work after the roadmap is confirmed. -->
+## License
 
-## Team, Credits, and License
-
-<!-- TODO: Add team name, member names, roles, and credits. -->
-
-<!-- TODO: Add the official SIH theme and any acknowledgements required by the event. -->
-
-<!-- TODO: Add a license after the owner selects one. No license is currently specified here. -->
-
-## Remaining Placeholders and Unverified Details
-
-- Official SIH26095 problem statement text and theme/domain.
-- Screenshot images at `docs/screenshots/react-dashboard.png`, `docs/screenshots/react-inspector.png`, and `docs/screenshots/html-dashboard.png`.
-- Demo video URL or file at `docs/demo.mp4`.
-- Owner-approved future-work roadmap.
-- Team name, member names, roles, and credits/acknowledgements.
-- Project license.
-- The requested `POST /api/reset` route is not verifiable as an implemented endpoint because it is absent from the current backend code; verify or implement it before documenting it as available.
-- Render/Vercel/Neon/Supabase deployment URLs and free-tier details were supplied in the project handoff; application source alone cannot verify current provider state or policy.
